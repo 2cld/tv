@@ -13,6 +13,11 @@ tv.2cld.net
 Audio
 - https://www.youtube.com/@Moon-MindTemple/videos
 - https://www.youtube.com/@rockduk2171
+- https://www.youtube.com/@academic_avengers/videos
+- https://www.youtube.com/@thesleepymonk/videos
+- https://www.youtube.com/@securityNow
+- https://www.youtube.com/@windowsweekly
+- https://www.youtube.com/@IntelligentMachinesPodcast/videos
 - tbd
 
 development site for storage backend and simple frontend
