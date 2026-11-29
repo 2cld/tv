@@ -11,6 +11,7 @@ tv.2cld.net
 - tbd
 
 Audio
+- [rip CD](./audio-rip.md)
 - https://www.youtube.com/@Moon-MindTemple/videos
 - https://www.youtube.com/@rockduk2171
 - https://www.youtube.com/@academic_avengers/videos
