@@ -34,6 +34,39 @@ Quick Tip on Plex & Metadata
 Windows Media Player Legacy occasionally pulls low-resolution cover art or inconsistent "Album Artist" tags for compilation CDs. If you plan to drop these folders straight into Plex, double-check that the Album Artist field is populated on multi-artist albums so Plex doesn't split a single soundtrack into 15 separate albums.
 If you run into any missing track info on older/obscure CDs or want a quick way to batch-fix metadata and high-res cover art afterward, let me know and I can recommend a lightweight tagging tool.
 
+## Windows online album db
+
+- Use [https://picard.musicbrainz.org/](https://picard.musicbrainz.org/)
+
+For looking up or fixing missing CD metadata, I would use MusicBrainz (ideally paired with its free desktop tagger, MusicBrainz Picard).
+Because Windows Media Player Legacy relies on older, less frequently updated databases (like freedb/AllMusic), it often misses obscure, independent, or newer releases. MusicBrainz is the gold-standard, community-maintained open music encyclopedia—and it is also the exact database Plex uses behind the scenes to match your music library.
+
+Top Online Album Databases
+
+| Database	| Best For	| Why It Stands Out |
+|---|---|---
+| MusicBrainz (musicbrainz.org)	| Overall accuracy & Plex compatibility	| Uses acoustic fingerprinting (AcoustID) and disc Table of Contents (TOC) IDs to identify the exact pressing, region, and release year of a CD.| 
+| Discogs (discogs.com)	| Rare, indie, & physical pressings	| Massive user-submitted database of physical releases, making it unbeatable for obscure local bands, promo CDs, and specific matrix numbers.| 
+| GnuDB (gnudb.org)	| Legacy CDDB rippers	| The active, open-source successor to the now-defunct freedb service; useful if you need a drop-in URL for older CD ripping software.| 
+
+
+How to Easily Apply This Info to Your Ripped Files
+
+Instead of manually typing track names into Windows Media Player, rip your CD as-is (even if it says Unknown Album) and run the folder through one of these free tools:
+- • MusicBrainz Picard (Best Automated Workflow):
+	1. Drag your ripped album folder into Picard and click Cluster > Lookup (or Scan if track names are completely blank, which analyzes the actual audio waveform).
+	2. Picard pulls the exact metadata and high-resolution cover art from MusicBrainz and embeds it directly into your FLAC files.
+	3. Click Save and drop the folder straight into Plex.
+- • Mp3tag (Best for Manual Control & Discogs):
+	• If MusicBrainz doesn't have an obscure CD, open the folder in Mp3tag, click Tag Sources > Discogs, search by album name or barcode, and apply the tags in one click.
+(Note: Both Picard and Mp3tag are free and run on Windows and Linux).
+
+If you'd like, let me know:
+- • Whether you want to fix metadata on CDs you've already ripped or point your ripper directly to MusicBrainz/GnuDB before ripping
+- • If you're running into trouble matching compilation albums or multi-disc box sets
+I can walk you through the exact tagging setup so Plex organizes them cleanly.
+
+
 # Linux
 
 To rip CDs to FLAC from the Linux command line, I would use abcde (A Better CD Encoder).
